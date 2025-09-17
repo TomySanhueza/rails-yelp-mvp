@@ -1,0 +1,9 @@
+<div class="container mt-4 p-4 shadow">
+  <h1>Restaurants</h1>
+  <% @restaurants.each do |restaurant| %>
+  <p> 
+  <%= restaurant.name%> <%= link_to "Show", restaurant_path(restaurant), class: "btn btn-info" %>
+  </p>
+  <% end %>
+  <%= link_to "Create New Restaurant", new_restaurant_path, class: "btn btn-primary" %>
+</div>

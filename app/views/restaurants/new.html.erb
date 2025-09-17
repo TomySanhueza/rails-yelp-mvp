@@ -1,0 +1,9 @@
+<div class="container mt-4 p-4 shadow">
+  <h1>Create a New Restaurant</h1>
+  <%= simple_form_for @restaurant do |f| %>
+    <%= f.input :name %>
+    <%= f.input :address %>
+    <%= f.input :category, collection: Restaurant::CATEGORIES %>
+    <%= f.button :submit, "Create Restaurant", class: "btn btn-primary" %> <%= link_to "Volver", restaurants_path, class: "btn btn-secondary" %>
+  <% end %>
+</div>
